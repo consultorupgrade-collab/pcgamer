@@ -1,0 +1,9 @@
+PASTA DOS MODELOS 3D DOS GABINETES
+
+1. Envie esta pasta "modelos" (com os 7 arquivos .pcm) para uma hospedagem, por exemplo GitHub Pages.
+2. Copie o endereço final da pasta, terminando com "/".
+   Exemplo: https://SEU-USUARIO.github.io/consultor-upgrade/modelos/
+3. No arquivo index.html, procure por PC_MODELS_URL e troque "modelos/" por esse endereço.
+4. No Google Sites, cole novamente o código incorporado para atualizar.
+
+Enquanto os modelos não estiverem no ar, o site mostra o desenho 3D padrão como reserva.
